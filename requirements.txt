@@ -1,0 +1,5 @@
+numpy
+pandas
+seaborn
+#triggers setup.py when requirements.txt file is runned...
+-e .
